@@ -1,0 +1,585 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Certificación Start Brows — Técnica Profesional en Cejas · Lyznyz Academia</title>
+<meta name="description" content="7 semanas presenciales en Caracas. Conviértete en Técnica Profesional integral en cejas: análisis, diseño, colorimetría, depilación, laminado y pestañas. Grupos de máx. 8 alumnas. Certificación avalada." />
+<meta property="og:title" content="Certificación Start Brows · Lyznyz Academia" />
+<meta property="og:description" content="Formación técnica integral en estilismo de cejas y depilación facial. 7 semanas, grupos reducidos, certificación profesional." />
+<meta property="og:image" content="founders.jpeg" />
+<meta name="twitter:card" content="summary_large_image" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      fontFamily: {
+        display: ['"Playfair Display"', 'Georgia', 'serif'],
+        sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+      },
+      colors: {
+        background: 'var(--background)',
+        foreground: 'var(--foreground)',
+        card: 'var(--card)',
+        primary: { DEFAULT: 'var(--primary)', foreground: 'var(--primary-foreground)' },
+        muted: { DEFAULT: 'var(--muted)', foreground: 'var(--muted-foreground)' },
+        border: 'var(--border)',
+        wine: 'var(--wine)',
+        'wine-deep': 'var(--wine-deep)',
+        cream: 'var(--cream)',
+        ink: 'var(--ink)',
+        gold: 'var(--gold)',
+      }
+    }
+  }
+}
+</script>
+
+<style>
+:root{
+  --cream:#f7f3ec;
+  --ink:#1a1410;
+  --wine:#c8102e;
+  --wine-deep:#7a1421;
+  --gold:#d9b27a;
+  --background:var(--cream);
+  --foreground:var(--ink);
+  --card:#fbf8f2;
+  --primary:var(--wine);
+  --primary-foreground:var(--cream);
+  --muted:#ece6dc;
+  --muted-foreground:#6b5d54;
+  --border:#e3dccf;
+}
+html{scroll-behavior:smooth}
+body{background:var(--background);color:var(--foreground);font-family:Inter,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{font-family:"Playfair Display",Georgia,serif;letter-spacing:-.02em}
+
+@keyframes bg-pan-tr{0%{background-position:0% 100%}100%{background-position:100% 0%}}
+@keyframes reveal-up{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)}}
+@keyframes float-soft{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes shimmer{0%{background-position:-200% 0}100%{background-position:200% 0}}
+@keyframes flip-word{
+  0%,18%{transform:translateY(0);opacity:1}
+  22%,42%{transform:translateY(-100%);opacity:0}
+  46%,68%{transform:translateY(-200%);opacity:0}
+  72%,92%{transform:translateY(-300%);opacity:0}
+  96%,100%{transform:translateY(-400%);opacity:0}
+}
+@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes pulse-ring{
+  0%{box-shadow:0 0 0 0 rgba(200,16,46,.5)}
+  100%{box-shadow:0 0 0 18px rgba(200,16,46,0)}
+}
+
+.gradient-text{
+  background:linear-gradient(110deg,var(--wine-deep) 0%,var(--wine) 35%,var(--gold) 70%,var(--wine) 100%);
+  background-size:300% 300%;
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  animation:bg-pan-tr 8s ease-in-out infinite alternate;
+}
+.reveal{opacity:0;animation:reveal-up .9s cubic-bezier(.2,.7,.2,1) forwards}
+.float-soft{animation:float-soft 5s ease-in-out infinite}
+.marquee-track{animation:marquee 30s linear infinite;width:max-content;display:flex}
+.pulse-ring{animation:pulse-ring 2s ease-out infinite}
+.shimmer-line{background:linear-gradient(90deg,transparent,rgba(255,255,255,.4),transparent);background-size:200% 100%;animation:shimmer 2.5s linear infinite}
+
+.flip-mask{height:1.1em;overflow:hidden;display:inline-block;vertical-align:-.18em}
+.flip-mask > span{display:block;animation:flip-word 8s cubic-bezier(.6,.05,.2,1) infinite}
+
+.scroll-fade > *{opacity:0;transform:translateY(28px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+.scroll-fade.in-view > *{opacity:1;transform:translateY(0)}
+.scroll-fade.in-view > *:nth-child(2){transition-delay:.08s}
+.scroll-fade.in-view > *:nth-child(3){transition-delay:.16s}
+.scroll-fade.in-view > *:nth-child(4){transition-delay:.24s}
+.scroll-fade.in-view > *:nth-child(5){transition-delay:.32s}
+
+.module-card{perspective:1200px}
+.module-card-inner{transform-style:preserve-3d;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.module-card:hover .module-card-inner{transform:rotateX(6deg) rotateY(-6deg) translateZ(8px)}
+
+.grain::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.06;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/></filter><rect width='100%' height='100%' filter='url(%23n)' opacity='0.6'/></svg>")}
+
+.accordion{display:grid;grid-template-rows:0fr;opacity:0;transition:all .5s ease}
+.accordion.open{grid-template-rows:1fr;opacity:1;margin-top:1rem}
+.accordion > div{overflow:hidden}
+</style>
+</head>
+<body class="overflow-x-hidden">
+
+<!-- NAV -->
+<header class="fixed top-0 left-0 right-0 z-50 backdrop-blur-md bg-[color:var(--background)]/85 border-b border-[color:var(--border)]/60">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 h-14 sm:h-16 flex items-center justify-between gap-3">
+    <a href="#top" class="flex flex-col items-center leading-none">
+      <span class="font-display font-bold tracking-[-0.04em] text-primary text-lg sm:text-xl">STAR<span class="inline-block mx-[0.05em]">★</span>BROWS</span>
+      <span class="text-primary font-bold tracking-[0.4em] text-[8px] sm:text-[9px] mt-1">CERTIFICACIÓN</span>
+    </a>
+    <nav class="hidden lg:flex items-center gap-7 text-sm text-[color:var(--muted-foreground)]">
+      <a href="#pensum" class="hover:text-[color:var(--foreground)] transition">Pénsum</a>
+      <a href="#fundadoras" class="hover:text-[color:var(--foreground)] transition">Fundadoras</a>
+      <a href="#incluye" class="hover:text-[color:var(--foreground)] transition">Incluye</a>
+      <a href="#precio" class="hover:text-[color:var(--foreground)] transition">Inversión</a>
+    </nav>
+    <a href="#inscripcion" class="inline-flex items-center gap-1.5 rounded-full bg-primary text-[color:var(--primary-foreground)] px-3.5 py-2 text-xs sm:text-sm font-medium hover:opacity-90 transition shrink-0">
+      Reservar <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+    </a>
+  </div>
+</header>
+
+<main class="min-h-screen">
+
+<!-- HERO -->
+<section id="top" class="relative pt-28 pb-16 md:pt-40 md:pb-28 grain overflow-hidden">
+  <div class="absolute -top-40 -right-40 w-[600px] h-[600px] rounded-full opacity-30 blur-3xl" style="background:radial-gradient(circle,var(--wine) 0%,transparent 70%)"></div>
+  <div class="absolute -bottom-32 -left-32 w-[500px] h-[500px] rounded-full opacity-15 blur-3xl" style="background:radial-gradient(circle,var(--wine-deep) 0%,transparent 70%)"></div>
+
+  <div class="relative mx-auto max-w-7xl px-5 sm:px-6 grid lg:grid-cols-[1.1fr_1fr] gap-10 lg:gap-16 items-center">
+    <div class="reveal min-w-0">
+      <div class="inline-flex items-center gap-2 rounded-full border border-primary/30 bg-primary/5 px-3 py-1 text-[10px] sm:text-xs uppercase tracking-[0.2em] text-primary">
+        <i data-lucide="sparkles" class="w-3.5 h-3.5"></i> Certificación Presencial · Caracas
+      </div>
+      <h1 class="mt-5 font-display text-[2.5rem] sm:text-6xl lg:text-7xl leading-[1.02] font-bold">
+        Conviértete en una<br>
+        Técnica Profesional
+        <span class="flip-mask text-primary italic">
+          <span>
+            <span class="block">integral</span>
+            <span class="block">experta</span>
+            <span class="block">rentable</span>
+            <span class="block">certificada</span>
+            <span class="block">integral</span>
+          </span>
+        </span><br>
+        <span class="gradient-text">en cejas.</span>
+      </h1>
+      <p class="mt-6 text-base sm:text-lg text-[color:var(--muted-foreground)] max-w-xl leading-relaxed">
+        <strong class="text-[color:var(--foreground)]">7 semanas. Grupos de máximo 8 alumnas. Certificación avalada.</strong>
+        Domina el análisis facial, el diseño, la colorimetría, la depilación profesional, el laminado y las pestañas comerciales — con acompañamiento personalizado de Lyznyz Academia.
+      </p>
+
+      <div class="mt-7 flex flex-wrap items-center gap-3 sm:gap-4">
+        <a href="#inscripcion" class="group relative inline-flex items-center gap-2 rounded-full bg-primary text-[color:var(--primary-foreground)] px-6 sm:px-7 py-3.5 sm:py-4 text-sm sm:text-base font-medium shadow-lg hover:shadow-xl transition pulse-ring">
+          Reservar mi cupo <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </a>
+        <a href="#pensum" class="text-sm text-[color:var(--foreground)]/80 underline underline-offset-4 decoration-primary/50 hover:decoration-primary">Ver pénsum completo →</a>
+      </div>
+
+      <div class="mt-9 grid grid-cols-2 sm:grid-cols-4 gap-5 max-w-xl">
+        <div class="flex flex-col items-start gap-1.5"><i data-lucide="calendar" class="w-5 h-5 text-primary"></i><span class="text-xs font-medium text-[color:var(--muted-foreground)]">7 semanas</span></div>
+        <div class="flex flex-col items-start gap-1.5"><i data-lucide="clock" class="w-5 h-5 text-primary"></i><span class="text-xs font-medium text-[color:var(--muted-foreground)]">42 horas</span></div>
+        <div class="flex flex-col items-start gap-1.5"><i data-lucide="users" class="w-5 h-5 text-primary"></i><span class="text-xs font-medium text-[color:var(--muted-foreground)]">Máx. 8 alumnas</span></div>
+        <div class="flex flex-col items-start gap-1.5"><i data-lucide="map-pin" class="w-5 h-5 text-primary"></i><span class="text-xs font-medium text-[color:var(--muted-foreground)]">Caracas</span></div>
+      </div>
+    </div>
+
+    <div class="reveal relative" style="animation-delay:.15s">
+      <div class="relative aspect-[3/4] rounded-3xl overflow-hidden border border-[color:var(--border)] shadow-2xl">
+        <img src="founders.jpeg" alt="Master instructoras de Lyznyz Academia · Certificación Start Brows" class="w-full h-full object-cover" />
+        <div class="absolute inset-0" style="background:linear-gradient(to top,rgba(26,20,16,.8),rgba(26,20,16,.1),transparent)"></div>
+        <div class="absolute bottom-5 left-5 right-5 text-cream">
+          <div class="text-[10px] uppercase tracking-[0.25em] opacity-80">Master Instructoras</div>
+          <div class="font-display text-xl sm:text-2xl mt-1">Lyznyz Academia</div>
+        </div>
+      </div>
+      <div class="absolute -bottom-5 -left-3 sm:-left-8 bg-card border border-[color:var(--border)] rounded-2xl shadow-xl p-3.5 sm:p-4 max-w-[230px] float-soft">
+        <div class="flex items-center gap-2"><i data-lucide="award" class="w-5 h-5 text-primary shrink-0"></i><span class="font-display text-sm font-semibold">Técnica Profesional</span></div>
+        <p class="mt-1 text-[11px] sm:text-xs text-[color:var(--muted-foreground)] leading-snug">Certificado avalado por Lyznyz Academia · Caracas, Venezuela</p>
+      </div>
+      <div class="absolute -top-3 -right-2 sm:-right-4 bg-primary text-[color:var(--primary-foreground)] rounded-2xl px-3.5 sm:px-4 py-2.5 sm:py-3 shadow-xl rotate-3">
+        <div class="text-[9px] sm:text-[10px] uppercase tracking-widest opacity-80">Desde</div>
+        <div class="font-display text-xl sm:text-2xl font-bold leading-none">240$ / 280€</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="border-y border-[color:var(--border)] bg-card/40 py-4 overflow-hidden">
+  <div class="marquee-track gap-10 text-[color:var(--muted-foreground)]" id="marquee"></div>
+</div>
+
+<!-- PAIN -->
+<section class="scroll-fade relative py-20 md:py-32">
+  <div class="mx-auto max-w-5xl px-5 sm:px-6 text-center">
+    <div class="text-xs uppercase tracking-[0.25em] text-primary">El problema real</div>
+    <h2 class="mt-4 font-display text-3xl sm:text-5xl md:text-6xl leading-[1.05]">
+      La diferencia entre una aficionada<br class="hidden sm:block">
+      y una <span class="gradient-text">profesional de éxito</span>…
+    </h2>
+    <p class="mt-7 text-base sm:text-lg text-[color:var(--muted-foreground)] max-w-3xl mx-auto leading-relaxed">
+      … radica en la calidad de su formación y su capacidad de resolver cualquier caso que llegue a su silla de trabajo.
+      Los cursos sueltos te dejan con información fragmentada. <strong class="text-[color:var(--foreground)]">Start Brows</strong> te da una base técnica completa para que cobres lo que vales y construyas una reputación impecable.
+    </p>
+  </div>
+  <div class="mt-14 mx-auto max-w-6xl px-5 sm:px-6 grid md:grid-cols-3 gap-5" id="pain-cards"></div>
+</section>
+
+<!-- FOUNDERS -->
+<section id="fundadoras" class="scroll-fade relative py-20 md:py-32 bg-card/40 border-y border-[color:var(--border)]">
+  <div class="mx-auto max-w-6xl px-5 sm:px-6 grid lg:grid-cols-[1fr_1.1fr] gap-10 lg:gap-16 items-center">
+    <div class="relative">
+      <div class="aspect-[3/4] rounded-3xl overflow-hidden border border-[color:var(--border)] shadow-xl">
+        <img src="founders.jpeg" alt="Master instructoras de Lyznyz Academia" class="w-full h-full object-cover" loading="lazy" />
+      </div>
+      <div class="absolute -bottom-5 -right-3 sm:-right-6 bg-primary text-[color:var(--primary-foreground)] rounded-2xl px-4 py-3 shadow-xl">
+        <div class="text-[10px] uppercase tracking-widest opacity-80">+15 ediciones</div>
+        <div class="font-display text-lg font-bold leading-none mt-1">de alumnas formadas</div>
+      </div>
+    </div>
+    <div class="min-w-0">
+      <div class="text-xs uppercase tracking-[0.25em] text-primary">Tus Master Instructoras</div>
+      <h2 class="mt-3 font-display text-3xl sm:text-4xl md:text-5xl leading-tight">"El éxito de mis alumnas <span class="italic">es mi éxito</span>."</h2>
+      <p class="mt-5 text-[color:var(--muted-foreground)] leading-relaxed">
+        Lyznyz Academia ha formado a más de 15 ediciones de alumnas. Muchas trabajan hoy en los mejores spas de Caracas, otras fueron contratadas exclusivamente para diseños en centros de micropigmentación, y muchas otras construyeron su independencia económica desde cero gracias a esta formación.
+      </p>
+      <ul class="mt-6 space-y-3" id="founders-list"></ul>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT YOU LEARN -->
+<section id="que-aprenderas" class="scroll-fade relative py-20 md:py-32">
+  <div class="mx-auto max-w-7xl px-5 sm:px-6">
+    <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-12">
+      <div>
+        <div class="text-xs uppercase tracking-[0.25em] text-primary">Lo que dominarás</div>
+        <h2 class="mt-3 font-display text-3xl sm:text-4xl md:text-5xl leading-tight max-w-2xl">8 áreas que te convierten en <span class="italic">especialista integral</span>.</h2>
+      </div>
+      <p class="text-[color:var(--muted-foreground)] max-w-md">Cada semana suma una habilidad nueva. Sales con un servicio completo, no con una técnica suelta.</p>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5" id="wyl-grid"></div>
+  </div>
+</section>
+
+<!-- PENSUM -->
+<section id="pensum" class="scroll-fade relative py-20 md:py-32 bg-card/40 border-y border-[color:var(--border)]">
+  <div class="mx-auto max-w-6xl px-5 sm:px-6">
+    <div class="text-center mb-12">
+      <div class="text-xs uppercase tracking-[0.25em] text-primary">Pénsum académico</div>
+      <h2 class="mt-3 font-display text-3xl sm:text-4xl md:text-5xl">7 semanas · 1 clase semanal · 6 horas por clase</h2>
+      <p class="mt-4 text-[color:var(--muted-foreground)] max-w-2xl mx-auto text-sm sm:text-base">42 horas académicas en total · Sábados de 10:00 AM a 4:00 PM · Teoría, demostración en modelo real y práctica supervisada.</p>
+    </div>
+    <div class="grid lg:grid-cols-2 gap-4" id="pensum-grid"></div>
+  </div>
+</section>
+
+<!-- INCLUDES -->
+<section id="incluye" class="scroll-fade relative py-20 md:py-32">
+  <div class="mx-auto max-w-6xl px-5 sm:px-6">
+    <div class="text-center mb-12">
+      <div class="text-xs uppercase tracking-[0.25em] text-primary">Beneficios exclusivos</div>
+      <h2 class="mt-3 font-display text-3xl sm:text-4xl md:text-5xl">No solo estudias. <span class="gradient-text">Te equipas para producir.</span></h2>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5" id="inc-grid"></div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section id="precio" class="scroll-fade relative py-20 md:py-32 bg-card/40 border-y border-[color:var(--border)]">
+  <div class="mx-auto max-w-6xl px-5 sm:px-6">
+    <div class="text-center mb-12">
+      <div class="text-xs uppercase tracking-[0.25em] text-primary">Inversión</div>
+      <h2 class="mt-3 font-display text-3xl sm:text-4xl md:text-5xl">Elige el plan que se adapta a ti.</h2>
+      <p class="mt-4 text-[color:var(--muted-foreground)] max-w-2xl mx-auto text-sm sm:text-base">Reserva tu cupo con <strong class="text-[color:var(--foreground)]">$5</strong> y cancela el resto el día del curso según el plan elegido.</p>
+    </div>
+    <div class="grid md:grid-cols-3 gap-5" id="pricing-grid"></div>
+    <div class="mt-10 grid sm:grid-cols-2 gap-4 max-w-3xl mx-auto text-sm">
+      <div class="flex gap-3 rounded-2xl border border-[color:var(--border)] bg-background p-4">
+        <i data-lucide="wallet" class="w-5 h-5 text-primary shrink-0"></i>
+        <p class="text-[color:var(--muted-foreground)]"><strong class="text-[color:var(--foreground)]">Reserva con $5.</strong> El restante se cancela el día del curso según tu plan.</p>
+      </div>
+      <div class="flex gap-3 rounded-2xl border border-[color:var(--border)] bg-background p-4">
+        <i data-lucide="shield-check" class="w-5 h-5 text-primary shrink-0"></i>
+        <p class="text-[color:var(--muted-foreground)]"><strong class="text-[color:var(--foreground)]">Sin reembolsos.</strong> Puedes reprogramar una clase. La segunda falta sin aviso implica pérdida del cupo.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="scroll-fade relative py-20 md:py-32">
+  <div class="mx-auto max-w-3xl px-5 sm:px-6">
+    <div class="text-center mb-10">
+      <div class="text-xs uppercase tracking-[0.25em] text-primary">Preguntas frecuentes</div>
+      <h2 class="mt-3 font-display text-3xl sm:text-4xl md:text-5xl">Resolvemos tus dudas.</h2>
+    </div>
+    <div class="space-y-3" id="faq-list"></div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section id="inscripcion" class="scroll-fade relative py-20 md:py-32 bg-ink text-cream overflow-hidden">
+  <div class="absolute -top-32 -left-32 w-[500px] h-[500px] rounded-full opacity-20 blur-3xl" style="background:radial-gradient(circle,var(--wine) 0%,transparent 70%)"></div>
+  <div class="absolute -bottom-32 -right-32 w-[500px] h-[500px] rounded-full opacity-20 blur-3xl" style="background:radial-gradient(circle,var(--gold) 0%,transparent 70%)"></div>
+  <div class="relative mx-auto max-w-4xl px-5 sm:px-6 text-center">
+    <div class="text-xs uppercase tracking-[0.25em] text-primary">Cupos limitados</div>
+    <h2 class="mt-4 font-display text-3xl sm:text-5xl md:text-6xl leading-tight">
+      Solo <span class="text-primary">8 alumnas</span> por promoción.<br>
+      <span class="gradient-text">Reserva el tuyo hoy.</span>
+    </h2>
+    <p class="mt-6 text-cream/80 max-w-2xl mx-auto leading-relaxed">La calidad de la formación está garantizada por el tamaño del grupo. Cuando se agotan los 8 cupos, se cierra la promoción.</p>
+    <div class="mt-9 flex flex-col sm:flex-row items-center justify-center gap-4">
+      <a href="#inscripcion" class="group inline-flex items-center gap-2 rounded-full bg-primary text-[color:var(--primary-foreground)] px-7 py-4 text-base font-medium shadow-xl transition pulse-ring">
+        Reservar con $5 <i data-lucide="arrow-right" class="w-4 h-4"></i>
+      </a>
+      <a href="#inscripcion" class="inline-flex items-center gap-2 rounded-full border border-cream/30 text-cream px-7 py-4 text-base font-medium hover:bg-cream/5 transition">
+        <i data-lucide="message-circle" class="w-5 h-5"></i> Escribir por WhatsApp
+      </a>
+    </div>
+    <div class="mt-8 flex flex-wrap justify-center gap-4 text-xs text-cream/60 uppercase tracking-[0.2em]">
+      <span class="flex items-center gap-1.5"><i data-lucide="star" class="w-3.5 h-3.5 text-primary"></i> +15 ediciones</span>
+      <span class="flex items-center gap-1.5"><i data-lucide="award" class="w-3.5 h-3.5 text-primary"></i> Avalado</span>
+      <span class="flex items-center gap-1.5"><i data-lucide="map-pin" class="w-3.5 h-3.5 text-primary"></i> Caracas</span>
+    </div>
+  </div>
+</section>
+
+<footer class="border-t border-[color:var(--border)] py-10 px-5 sm:px-6">
+  <div class="mx-auto max-w-7xl grid sm:grid-cols-[auto_1fr_auto] items-center gap-6">
+    <div class="flex flex-col items-center leading-none">
+      <span class="font-display font-bold tracking-[-0.04em] text-primary text-base">STAR★BROWS</span>
+      <span class="text-primary font-bold tracking-[0.4em] text-[7px] mt-1">CERTIFICACIÓN</span>
+    </div>
+    <p class="text-xs sm:text-sm text-[color:var(--muted-foreground)] text-center sm:text-left">© <span id="year"></span> Lyznyz Academia · Certificación Start Brows · Caracas, Venezuela</p>
+    <div class="flex items-center gap-4 text-xs text-[color:var(--muted-foreground)] justify-self-center sm:justify-self-end">
+      <a href="#pensum" class="hover:text-[color:var(--foreground)] transition">Pénsum</a>
+      <a href="#precio" class="hover:text-[color:var(--foreground)] transition">Inversión</a>
+      <a href="#inscripcion" class="hover:text-[color:var(--foreground)] transition">Contacto</a>
+    </div>
+  </div>
+</footer>
+
+</main>
+
+<script src="https://unpkg.com/lucide@latest"></script>
+<script>
+// ---------- Data ----------
+const marqueeItems = ["Brow Analysis","Brow Design","Colorimetría","Henna & Tinte","Depilación con cera","Hilo & Pinza","Brow Laminado","Pestañas punto a punto","Cat Eye","Volumen Ruso","Manual de mayoristas","Portafolio profesional"];
+
+const pain = [
+  {t:"Información completa, no fragmentada", d:"Análisis + diseño + color + depilación + laminado + pestañas. Todo en un solo programa estructurado."},
+  {t:"Grupos de máximo 8 alumnas", d:"Atención personalizada, retroalimentación en tiempo real y corrección individual sin interrumpir la clase."},
+  {t:"Respaldo técnico profesional", d:"Certificación que te permite ofrecer servicios independientes o postularte a spas y studios de belleza."},
+];
+
+const foundersBullets = [
+  "Metodología propia probada en 15+ promociones",
+  "Acompañamiento técnico de por vida vía WhatsApp",
+  "Grupos reducidos: te conocemos, te corregimos, te impulsamos",
+  "Aval institucional de Lyznyz Academia (Venezuela)",
+];
+
+const wyl = [
+  {i:"scan-face",t:"Brow Analysis",d:"Diagnóstico de casos extremos: cicatrices, quemaduras, post-quimioterapia, asimetrías."},
+  {i:"pen-tool",t:"Brow Design",d:"Metodología de 6 pasos. Vernier, hilo, pincel angular y Brow Paste."},
+  {i:"eye",t:"Pestañas punto a punto",d:"Cluster, Volumen Ruso, Cat Eye, Muñeca, Ardilla. Efecto cortina + sellado."},
+  {i:"palette",t:"Colorimetría · Henna & Tinte",d:"Neutralización de amarillos, verdes, rojos, naranjas y grises. Fórmula infalible."},
+  {i:"scissors",t:"Depilación profesional",d:"Cera, hilo y pinza. Manejo de vellos enquistados, pieles sensibles y bioseguridad."},
+  {i:"layers",t:"Brow Laminado",d:"Permanente, neutralizante, nutriente. Tiempos exactos según tipo de vello y piel."},
+  {i:"camera",t:"Portafolio profesional",d:"Fotos antes/después que hablen por ti y respalden tu técnica frente a clientas."},
+  {i:"trophy",t:"Proyecto final integral",d:"Estilismo completo en modelo real evaluado por las master instructoras."},
+];
+
+const weeks = [
+  {n:"01",t:"Brow Analysis · Análisis Profesional",sub:"Desarrolla el ojo clínico antes de diseñar.",topics:[
+    "Diagnóstico de casos extremos: ceja en coma, S, asimetría, confluencia",
+    "Cicatrices, lunares, verrugas y quemaduras",
+    "Tipos de piel y su comportamiento (grasa, seca, mixta, quebradiza)",
+    "Toma profesional de fotos del 'antes' y comunicación no verbal",
+    "Casos especiales: post-quimioterapia, tercera edad",
+    "IbisPaint: correcciones digitales sobre +50 casos reales",
+  ]},
+  {n:"02",t:"Brow Design · Diseño Profesional",sub:"La metodología de 6 pasos para cejas perfectas.",topics:[
+    "Parámetros: inicio, altura, cola, grosores y longitudes",
+    "Crayón vs. Brow Paste según el tipo de piel",
+    "Líneas guía, puntos fundamentales y corrección de errores",
+    "Herramientas profesionales: pincel angular, vernier, hilo",
+    "Demostración en modelo real + práctica supervisada (50% del tiempo)",
+    "Certificado de aprobación del diseño correcto",
+  ]},
+  {n:"03",t:"Pestañas Punto a Punto & Comerciales",sub:"Un servicio complementario altamente rentable.",topics:[
+    "Adhesivos: Ardell, Salon Pro y componentes abrasivos",
+    "Marcas, curvaturas (C, D), grosores: Cluster, Volumen Ruso, 30D, 20D",
+    "Herramientas: pinzas, anillos, espirales, lid brush, gasas mágicas",
+    "Removedores y limpiadores profesionales (sin agua micelar)",
+    "Técnica 'efecto cortina' + sellado profesional",
+    "Diseños: Cat Eye, Ruso, Muñeca, Ardilla — para todo tipo de ojo",
+  ]},
+  {n:"04",t:"Brow Color · Henna & Tinte (Colorimetría)",sub:"Acertar el color siempre, sin excepciones.",topics:[
+    "Teoría del color: primarios, secundarios, círculo cromático",
+    "Saturación, temperatura, matices, valores",
+    "Diferencia entre tinte (al vello) y henna (a la piel)",
+    "Fórmula del éxito: identificar base, neutralizar y matizar",
+    "Marcas: Menela, Vichy Beauty, Violet, RefectoCil",
+    "Práctica de mezclas en brazo + productos post-procedimiento",
+  ]},
+  {n:"05",t:"Depilación Facial Profesional",sub:"Acabado impecable, seguro y sin dolor innecesario.",topics:[
+    "Comportamiento de cada tipo de piel ante la cera",
+    "Ceras y bandas (tela, POP, suaves, rígidas) — temperatura correcta",
+    "Cómo estirar la piel para una depilación menos dolorosa",
+    "Productos pre-depilación (gel prepil) y post (crema ácida)",
+    "Técnicas: cera, hilo y pinza · vellos enquistados",
+    "Contraindicaciones: cuándo NO depilar (ácidos, skin care, pastillas)",
+  ]},
+  {n:"06",t:"Brow Laminado",sub:"El efecto 'ceja perfecta' que está marcando tendencia.",topics:[
+    "Tipos de vello y fase de crecimiento",
+    "Químicos: permanente, neutralizante, nutriente",
+    "Tiempos de exposición según tipo de piel y vello",
+    "Bioseguridad: guantes y tapabocas (riesgo alérgico)",
+    "Desintoxicación previa + técnica de peinado con gripper",
+    "Práctica completa supervisada en compañeras",
+  ]},
+  {n:"07",t:"Prueba Final · Proyecto Práctico",sub:"Estilismo integral en modelo real evaluado en vivo.",topics:[
+    "Brow Analysis: diagnóstico y plan de acción",
+    "Brow Design: metodología de 6 pasos",
+    "Depilación profesional",
+    "Colorimetría: henna y/o tinte aplicados correctamente",
+    "Laminado (opcional, recomendado)",
+    "Feedback personalizado de las master instructoras",
+  ]},
+];
+
+const includes = [
+  {i:"award",t:"Certificado de Técnica Profesional en Cejas",d:"Físico, firmado y sellado por Lyznyz Academia."},
+  {i:"book-open",t:"Manual exclusivo de mayoristas",d:"Contactos directos de proveedores. Ahorra hasta 40% en materiales desde la semana 1."},
+  {i:"camera",t:"Portafolio profesional construido en clase",d:"Tu mejor herramienta de venta. Fotos antes/después con respaldo técnico."},
+  {i:"message-circle",t:"Acompañamiento de por vida",d:"WhatsApp personal de las instructoras para resolver dudas técnicas siempre."},
+  {i:"users",t:"Grupos reducidos · máx. 8 alumnas",d:"Atención individual, corrección en tiempo real, ritmo respetado."},
+  {i:"arrow-right",t:"Ruta de crecimiento profesional",d:"Especializaciones, cursos complementarios y cómo escalar en la industria."},
+];
+
+const plans = [
+  {tag:"Máximo ahorro",t:"Contado",price:"240$",sub:"ó 280€",desc:"Pago único. Cubre inscripción + las 7 semanas completas. Sin cuotas.",highlight:true,cta:"Reservar al contado"},
+  {tag:"Financiado",t:"2 pagos",price:"130$ × 2",sub:"ó 150€ × 2",desc:"Primer pago al inicio · segundo pago en la semana 4 (antes del bloque de color). Total 260$ / 300€.",cta:"Pagar en 2 partes"},
+  {tag:"Más flexible",t:"Semanal",price:"25$ + 40$ × 7",sub:"ó 25€ + 40€ × 7",desc:"Inscripción + clase por clase. Total 305$ / 305€. Produce mientras aprendes.",cta:"Plan semanal"},
+];
+
+const faqs = [
+  {q:"¿Necesito experiencia previa?",a:"No. El programa está diseñado para guiar a principiantes absolutas desde los fundamentos y para perfeccionar a artistas con experiencia que buscan actualizarse."},
+  {q:"¿Cuánto dura el curso en total?",a:"7 semanas presenciales · 1 clase por semana · 6 horas por clase (10:00 AM a 4:00 PM) · 42 horas académicas en total."},
+  {q:"¿Qué pasa si falto a una clase?",a:"Puedes reprogramar la fecha de esa clase. La segunda falta consecutiva sin aviso implica la pérdida del cupo."},
+  {q:"¿Cómo es el certificado?",a:"Es un certificado físico avalado y firmado por Lyznyz Academia, que te acredita como Técnica Profesional en Cejas."},
+  {q:"¿Qué herramientas necesito para la práctica?",a:"Se recomienda un kit de materiales (aprox. $20 la primera semana, varía según marcas). Con el Manual de Mayoristas, accedes a precios de proveedor directo."},
+  {q:"¿Dónde se imparten las clases?",a:"Presencial en un salón profesional en Caracas, acondicionado y con todos los estándares de bioseguridad."},
+  {q:"¿Para qué me sirve esta certificación?",a:"Para ofrecer tus servicios de manera independiente con respaldo profesional, o para postularte con título técnico en cualquier Spa, Studio de belleza o centro de estética."},
+];
+
+// ---------- Render ----------
+const esc = s => s.replace(/[&<>"']/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+const items = [...marqueeItems, ...marqueeItems];
+document.getElementById('marquee').innerHTML = items.map(t=>`<div class="flex items-center gap-10 text-xs sm:text-sm uppercase tracking-[0.18em] shrink-0"><span>${esc(t)}</span><span class="text-primary">✦</span></div>`).join('');
+
+document.getElementById('pain-cards').innerHTML = pain.map((c,i)=>`
+  <div class="rounded-2xl border border-[color:var(--border)] bg-card p-6 sm:p-7 hover:border-primary/40 transition">
+    <div class="font-display text-xl font-semibold text-primary">0${i+1}</div>
+    <div class="mt-3 font-display text-lg sm:text-xl">${esc(c.t)}</div>
+    <p class="mt-2 text-sm text-[color:var(--muted-foreground)] leading-relaxed">${esc(c.d)}</p>
+  </div>`).join('');
+
+document.getElementById('founders-list').innerHTML = foundersBullets.map(t=>`
+  <li class="flex items-start gap-3 text-sm sm:text-base">
+    <i data-lucide="shield-check" class="w-5 h-5 text-primary shrink-0 mt-0.5"></i>
+    <span>${esc(t)}</span>
+  </li>`).join('');
+
+document.getElementById('wyl-grid').innerHTML = wyl.map(x=>`
+  <div class="group relative rounded-2xl border border-[color:var(--border)] bg-card p-5 sm:p-6 overflow-hidden hover:border-primary/50 transition">
+    <div class="absolute inset-x-0 -top-px h-px shimmer-line opacity-0 group-hover:opacity-100 transition"></div>
+    <i data-lucide="${x.i}" class="w-6 sm:w-7 h-6 sm:h-7 text-primary"></i>
+    <div class="mt-3 font-display text-base sm:text-lg font-semibold">${esc(x.t)}</div>
+    <p class="mt-1.5 text-xs sm:text-sm text-[color:var(--muted-foreground)] leading-relaxed">${esc(x.d)}</p>
+  </div>`).join('');
+
+document.getElementById('pensum-grid').innerHTML = weeks.map((m,i)=>`
+  <div class="module-card">
+    <button data-acc="${i}" class="module-card-inner w-full text-left rounded-2xl border border-[color:var(--border)] bg-background p-5 sm:p-6 hover:border-primary/50 transition">
+      <div class="flex items-start justify-between gap-3">
+        <div class="min-w-0">
+          <div class="font-display text-xs sm:text-sm text-primary tracking-[0.2em] uppercase">Semana ${m.n}</div>
+          <div class="mt-1 font-display text-lg sm:text-xl font-semibold leading-tight">${esc(m.t)}</div>
+          <div class="mt-1 text-xs sm:text-sm text-[color:var(--muted-foreground)] italic">${esc(m.sub)}</div>
+        </div>
+        <i data-lucide="chevron-down" class="w-5 h-5 text-primary shrink-0 transition-transform acc-chev"></i>
+      </div>
+      <div class="accordion ${i===0?'open':''}">
+        <div>
+          <ul class="space-y-2 pt-1">
+            ${m.topics.map(tp=>`<li class="flex gap-2 text-xs sm:text-sm text-[color:var(--muted-foreground)]"><i data-lucide="check" class="w-4 h-4 text-primary shrink-0 mt-0.5"></i><span>${esc(tp)}</span></li>`).join('')}
+          </ul>
+        </div>
+      </div>
+    </button>
+  </div>`).join('');
+
+document.getElementById('inc-grid').innerHTML = includes.map(x=>`
+  <div class="rounded-2xl border border-[color:var(--border)] bg-card p-5 sm:p-6">
+    <i data-lucide="${x.i}" class="w-6 h-6 text-primary"></i>
+    <div class="mt-3 font-display text-base sm:text-lg font-semibold">${esc(x.t)}</div>
+    <p class="mt-1.5 text-xs sm:text-sm text-[color:var(--muted-foreground)] leading-relaxed">${esc(x.d)}</p>
+  </div>`).join('');
+
+document.getElementById('pricing-grid').innerHTML = plans.map(p=>`
+  <div class="relative rounded-3xl border p-6 sm:p-7 flex flex-col ${p.highlight?'border-primary bg-primary text-[color:var(--primary-foreground)] shadow-2xl md:scale-[1.03]':'border-[color:var(--border)] bg-background'}">
+    <div class="inline-flex self-start text-[10px] uppercase tracking-[0.22em] px-2.5 py-1 rounded-full ${p.highlight?'bg-white/15 text-[color:var(--primary-foreground)]':'bg-primary/10 text-primary'}">${esc(p.tag)}</div>
+    <div class="mt-4 font-display text-2xl">${esc(p.t)}</div>
+    <div class="mt-3">
+      <div class="font-display text-4xl sm:text-5xl font-bold leading-none">${esc(p.price)}</div>
+      <div class="mt-1 text-sm ${p.highlight?'opacity-80':'text-[color:var(--muted-foreground)]'}">${esc(p.sub)}</div>
+    </div>
+    <p class="mt-4 text-sm leading-relaxed ${p.highlight?'opacity-90':'text-[color:var(--muted-foreground)]'}">${esc(p.desc)}</p>
+    <a href="#inscripcion" class="mt-6 inline-flex items-center justify-center gap-2 rounded-full px-5 py-3 text-sm font-medium transition ${p.highlight?'bg-[color:var(--primary-foreground)] text-primary hover:opacity-90':'bg-primary text-[color:var(--primary-foreground)] hover:opacity-90'}">
+      ${esc(p.cta)} <i data-lucide="arrow-right" class="w-4 h-4"></i>
+    </a>
+  </div>`).join('');
+
+document.getElementById('faq-list').innerHTML = faqs.map((f,i)=>`
+  <button data-faq="${i}" class="w-full text-left rounded-2xl border border-[color:var(--border)] bg-card p-5 sm:p-6 hover:border-primary/40 transition block">
+    <div class="flex items-start justify-between gap-4">
+      <span class="font-display text-base sm:text-lg font-medium">${esc(f.q)}</span>
+      <i data-lucide="chevron-down" class="w-5 h-5 text-primary shrink-0 transition-transform acc-chev"></i>
+    </div>
+    <div class="accordion ${i===0?'open':''}">
+      <div><p class="text-sm text-[color:var(--muted-foreground)] leading-relaxed pt-1">${esc(f.a)}</p></div>
+    </div>
+  </button>`).join('');
+
+document.getElementById('year').textContent = new Date().getFullYear();
+
+// ---------- Interactions ----------
+function bindAccordion(selector){
+  document.querySelectorAll(selector).forEach(btn=>{
+    btn.addEventListener('click',()=>{
+      const acc = btn.querySelector('.accordion');
+      const chev = btn.querySelector('.acc-chev');
+      const open = acc.classList.toggle('open');
+      if(chev) chev.style.transform = open ? 'rotate(180deg)' : '';
+    });
+  });
+  // Initial chev state
+  document.querySelectorAll(selector + ' .accordion.open').forEach(acc=>{
+    const chev = acc.closest('button').querySelector('.acc-chev');
+    if(chev) chev.style.transform = 'rotate(180deg)';
+  });
+}
+bindAccordion('[data-acc]');
+bindAccordion('[data-faq]');
+
+// Scroll reveal
+const io = new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in-view'); io.unobserve(e.target); }});
+},{threshold:.12});
+document.querySelectorAll('.scroll-fade').forEach(el=>io.observe(el));
+
+// Lucide icons
+lucide.createIcons();
+</script>
+</body>
+</html>
